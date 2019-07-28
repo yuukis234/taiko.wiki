@@ -1,6 +1,3 @@
-Welcome to the taiko wiki!
+# Taiko説明書
 
-fdsafadfasf
-fdsafdafd
-
-# hogehoge
+　
